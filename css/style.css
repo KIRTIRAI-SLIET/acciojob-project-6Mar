@@ -1,0 +1,74 @@
+* {
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Inter', sans-serif;
+}
+
+body {
+background:#ffffff;
+color:#111;
+}
+
+/* Navbar */
+
+.navbar {
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+}
+
+.navbar nav a {
+margin:0 15px;
+text-decoration:none;
+font-size:16px;
+color:#333;
+}
+
+.navbar nav a:hover {
+text-decoration:underline;
+}
+
+/* Hero */
+
+.hero {
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:80px 60px;
+}
+
+.hero-text h1 {
+font-size:48px;
+margin-bottom:20px;
+}
+
+.hero-text p {
+font-size:18px;
+margin-bottom:30px;
+}
+
+/* Button */
+
+.btn-primary {
+background:#111;
+color:#fff;
+padding:12px 28px;
+border:none;
+border-radius:6px;
+cursor:pointer;
+transition:all 0.3s ease;
+}
+
+/* Hover Animation */
+
+.btn-primary:hover {
+transform:scale(1.08);
+background:#444;
+}
+
+.btn-primary:hover {
+    transform: scale(1.08);
+    background: #444;
+}

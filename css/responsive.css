@@ -1,0 +1,40 @@
+@media (max-width:1200px){
+
+    .hero{
+    flex-direction:column;
+    text-align:center;
+    }
+    
+    .hero-img{
+    margin-top:40px;
+    width:80%;
+    }
+}
+
+@media (max-width:768px){
+
+    .navbar{
+    padding:20px;
+    }
+    
+    .hero-text h1{
+    font-size:36px;
+    }
+    
+}
+
+@media (max-width:480px){
+
+    .navbar nav{
+    display:none;
+    }
+    
+    .hero{
+    padding:40px 20px;
+    }
+    
+    .hero-text h1{
+    font-size:28px;
+    }
+    
+}
